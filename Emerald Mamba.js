@@ -107,8 +107,10 @@ const profile = {
   roleNote: "A long-term target role involving software for robot control, perception, navigation, integration and testing. Entry-level opportunities may use related titles such as Software Engineer, Robotics Intern or Embedded Software Engineer.",
   contactText: "Add your professional contact details and portfolio links below so recruiters and collaborators can reach you.",
   contact: {
-    email: "ADD_YOUR_EMAIL",
-    github: "ADD_YOUR_GITHUB_USERNAME",
-    linkedin: "ADD_YOUR_LINKEDIN_URL"
+    email: "khayalethumamba2@gmail.com",
+    github: "EmeraldBlack-coder",
+    linkedin: "www.linkedin.com/in/
+emerald-mamba-1ab226366
+"
   }
 };
